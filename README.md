@@ -18,7 +18,9 @@ I'm interested in software development, data analysis, artificial intelligence, 
 - **Areas of Interest:** Data Analysis, Python Development, AI/ML, Software Engineering, Research
 
 ### 🚀 Featured Projects
-
+- Cafeteria Management System
+- Payroll Manager
+- Task Scheduling Application
 - **Frequent Itemset Mining:** Implementation of Apriori and FP-Growth algorithms for market basket analysis.
 - **Solar PV Forecasting & Energy Management:** Ongoing research involving solar PV forecasting, energy demand prediction, and battery energy management.
 
